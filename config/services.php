@@ -35,4 +35,14 @@ return [
         ],
     ],
 
+    'exam' => [
+        'base_url' => env('EXAM_API_BASE_URL', 'https://test.boaal.com'),
+        'paths' => [
+            'token' => env('EXAM_API_TOKEN_PATH', '/token'),
+            'investors' => env('EXAM_API_INVESTORS_PATH', '/investors'),
+            'funds' => env('EXAM_API_FUNDS_PATH', '/funds'),
+            'investments' => env('EXAM_API_INVESTMENTS_PATH', '/investments'),
+        ],
+    ],
+
 ];
