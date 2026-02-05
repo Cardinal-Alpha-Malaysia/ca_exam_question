@@ -15,6 +15,10 @@ Route::get('/instructions', function () {
 })->middleware(['auth', 'verified'])->name('dashboard');
 
 Route::get("investors", [\App\Http\Controllers\InvestorController::class, 'index'])->name('investors.index');
+Route::get("investors/create", [\App\Http\Controllers\InvestorController::class, 'create'])->name('investors.create');
+Route::post("investors", [\App\Http\Controllers\InvestorController::class, 'store'])->name('investors.store');
+Route::get("investors/{id}/edit", [\App\Http\Controllers\InvestorController::class, 'edit'])->name('investors.edit');
+Route::put("investors/{id}", [\App\Http\Controllers\InvestorController::class, 'update'])->name('investors.update');
 Route::get("funds", [FundController::class, 'index'])->name('funds.index');;
 Route::get("investments", [InvestmentController::class, 'index'])->name('investments.index');
 Route::get("graph", [GraphController::class, 'index'])->name('graph.index');
