@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    'exam' => [
+        'url' => env('EXAM_API_URL', 'https://exam.cardinalalpha.com/api'),
+        'token' => env('EXAM_API_TOKEN'),
+    ],
+
 ];
