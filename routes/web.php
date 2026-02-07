@@ -13,9 +13,10 @@ Route::get('/', function () {
 Route::get('/instructions', function () {
     return view('dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');
+// })->name('dashboard');
 
 Route::get("investors", [\App\Http\Controllers\InvestorController::class, 'index'])->name('investors.index');
-Route::get("funds", [FundController::class, 'index'])->name('funds.index');;
+Route::get("funds", [FundController::class, 'index'])->name('funds.index');
 Route::get("investments", [InvestmentController::class, 'index'])->name('investments.index');
 Route::get("graph", [GraphController::class, 'index'])->name('graph.index');
 Route::get('/exam', function () {
@@ -29,3 +30,4 @@ Route::middleware('auth')->group(function () {
 });
 
 require __DIR__.'/auth.php';
+require __DIR__.'/test.php';
